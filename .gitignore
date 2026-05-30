@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment / secrets — never commit these
+.env
+*.env
+
+# Agent state — contains PII (names, LinkedIn URLs)
+stargazer_tracker.json
+
+# IDE
+.vscode/
+.idea/
